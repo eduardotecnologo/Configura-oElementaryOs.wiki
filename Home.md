@@ -47,7 +47,7 @@ clear
 ### Install Oracle Java 8
 echo "Installing Oracle Java 8"
 
-sudo add-apt-repository ppa:webupd8team/java
+sudo add-apt-repository ppa:webupd8team/java 
 
 sudo apt-get update
 
