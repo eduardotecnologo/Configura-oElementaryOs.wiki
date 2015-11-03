@@ -10,7 +10,7 @@ sudo apt-get update
 sudo apt-get install ubuntu-tweak
 
 ### Instalação do LAMP
-sudo apt-get instal lamp-server^ phpmyadmin
+sudo apt-get install lamp-server^ phpmyadmin
 ### Programa para WebCam
 apt-get install cheese
 
