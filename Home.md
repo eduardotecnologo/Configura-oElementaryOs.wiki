@@ -22,6 +22,11 @@ sudo apt-get install ubuntu-tweak
 
 ### Instalação do LAMP
 sudo apt-get install lamp-server^ phpmyadmin
+### Como remover o LAMP completamente com apenas 1 comando!
+Aviso: for only experts!
+$dpkg -l *apache* *mysql* phpmyadmin | grep ^ii | awk '{ print $2}' | xargs sudo apt-get -y purge --auto-remove
+### fonte
+http://tuxtweaks.com/2010/10/remove-lamp-in-ubuntu/
 ### Programa para WebCam
 apt-get install cheese
 
