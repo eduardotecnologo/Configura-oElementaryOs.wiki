@@ -158,7 +158,7 @@ sudo apt-get install mplayer-fonts ttf-xfree86-nonfree xfs cabextract ttf-libera
 ### Install python
 echo "Installing python"
 
-sudo add-apt-repository ppa:fkrull/deadsnakes
+sudo add-apt-repository ppa:deadsnakes
 
 sudo apt-get update
 
